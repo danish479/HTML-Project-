@@ -1,0 +1,185 @@
+:root {
+  --primary-color: crimson;
+  --secondary-color: #000;
+  --text-light: #fff;
+  --transition: 0.3s ease;
+}
+
+* {
+  box-sizing: border-box; /* Better box sizing */
+  text-decoration: none;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  padding: 0 20px;
+}
+
+.navbar {
+  background-color: var(--primary-color);
+  padding: 10px 20px;
+  border-radius: 0 0 8px 8px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+
+}
+
+.navdiv {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  list-style: none;
+}
+
+.nav-links a {
+  color: var(--text-light);
+  font-weight: 600;
+  transition: var(--transition);
+}
+
+.b {
+  background-color: var(--secondary-color);
+  border: 1px solid var(--secondary-color);
+  border-radius: 5px;
+  padding: 6px 10px;
+  color: var(--text-light);
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.b:hover {
+  background-color: var(--text-light);
+  color: var(--secondary-color);
+}
+
+/* Hero Section */
+.hero-section {
+  padding-top: 120px;
+  display: flex;
+  flex-wrap: wrap; /* Helps on mobile */
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+}
+
+.pic {
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 0 20px var(--primary-color);
+}
+
+.button-search{
+  padding: 10px;
+ background-color: crimson;
+ border: none;
+ border-radius: 4px;
+ color: white;
+ font-weight: bold;
+ cursor: pointer;
+}
+
+.search-box {
+  margin-top: 20px;
+  display: flex;
+  gap: 10px;
+}
+
+.search-input {
+  flex: 2;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.logo{
+  background-color: black;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  padding: 6px 10px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+/* Responsive Grid */
+.car-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  padding: 50px 0;
+}
+
+.car-card {
+  background: #f9f9f9;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: transform 0.3s;
+}
+
+.car-card:hover {
+  transform: translateY(-5px);
+}
+
+.car-image {
+  
+  width: 100%;
+  height: 250px;
+  object-fit:cover;
+}
+
+.car-info {
+  padding: 15px;
+}
+
+.car-title {
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+/* Footer */
+footer {
+  background-color: var(--primary-color);
+  color: white;
+  padding: 40px 0;
+  margin-top: 40px;
+  border-radius: 10px 10px 0 0;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 50px;
+}
+
+.footer-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.footer-item img {
+  width: 30px;
+  filter: brightness(0) invert(1); /* Makes icons white */
+}
